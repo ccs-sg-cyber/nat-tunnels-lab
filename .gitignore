@@ -1,0 +1,18 @@
+# Segredos
+*.pem
+*.key
+*.ppk
+*.env
+*.log
+
+# Credenciais / configs locais
+credentials
+*.secret
+id_rsa*
+
+# Temporários
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
